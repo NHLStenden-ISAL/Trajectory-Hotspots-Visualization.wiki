@@ -1,7 +1,3 @@
-# Trajectory Hotspots Visualization User Manual
-
----
-
 ### Welcome!
 
 Trajectory Hotspots Visualization is a tool to visualize trajectories and their hotspots in 2D to help **YOU**.
