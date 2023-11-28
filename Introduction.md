@@ -48,4 +48,4 @@ The different algorithms could have different use cases, for example:
 
 ---
 
-Now that you're familiar with the algorithms check out the [Installation Guide](installation.md) to get started.
+Now that you're familiar with the algorithms check out the [Installation Guide](Installation) to get started.
