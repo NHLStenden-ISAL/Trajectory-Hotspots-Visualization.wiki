@@ -12,7 +12,7 @@ The configuration file is a simple text file with the following layout:
 | Car-Trajectory            | C:/mydata/trajectory2.txt | ,            | Space            | Contiguous Fixed-Length | 2            | 5                 |
 | Whale-Trajectory          | C:/mydata/trajectory3.txt | ,            | Newline          | Contiguous Fixed-Length | 6             |                   |
 
-The file would look like this:
+The file should look like this:
 
 ```text
 Bird-Migration-Trajectory C:/mydata/trajectory1.txt , ; get_hotspot_fixed_length_contiguous 1
