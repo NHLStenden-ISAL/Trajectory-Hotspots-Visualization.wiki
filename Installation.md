@@ -35,6 +35,9 @@ vcpkg integrate install
 Get the latest version of [Trajectory-Hotspots](https://github.com/NHLStenden-ISAL/Trajectory_Hotspots) library.
 
 It's recommended to not do this, there might be a mismatch between the library and the visualization tool.
+
+The newest version will most likely be installed with the latest version
+
 ```bash
 git submodule update --remote --merge
 ```
