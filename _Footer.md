@@ -1,1 +1,5 @@
-<center>[Home](home)</center>
+<div style="text-align: center;">
+
+[Home](home)
+
+</div>
