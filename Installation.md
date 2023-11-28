@@ -1,4 +1,4 @@
-# Download
+## Download
 
 1. [Download Latest Version](https://github.com/BardoBard/Trajectory-Hotspots-Visualization/releases/latest) and unzip.
 2. Make a config.txt (or use the existing one).
