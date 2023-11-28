@@ -54,3 +54,17 @@ Note the spaces between the values, these are required.
 
 When using a newline as delimiter use `N` as delimiter. like shown in the example above. Space is no different just use
 a space.
+
+***
+
+Paths can also be local from the .exe. e.g: examples/trajectory1.txt.
+
+This means that the config file can be anywhere.
+
+```text
+--- Trajectory-Hotspots-Visualization.exe
+--- config.txt
+--- examples
+    |--- config.txt
+    |--- trajectory1.txt
+```
