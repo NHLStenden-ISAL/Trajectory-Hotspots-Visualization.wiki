@@ -8,26 +8,26 @@ The configuration file is a simple text file with the following layout:
 
 | Name                      | File                      | Delimiter-XY | Delimiter-Points | Algorithm               | Length/Radius | (Optional) Header |
 |---------------------------|---------------------------|--------------|------------------|-------------------------|---------------|-------------------|
-| Bird-Migration-Trajectory | C:/mydata/trajectory1.txt | ,            | ;                | Contiguous Fixed-Length | 100           |                   |
-| Car-Trajectory            | C:/mydata/trajectory2.txt | ,            | Space            | Contiguous Fixed-Length | 10            | 5                 |
+| Bird-Migration-Trajectory | C:/mydata/trajectory1.txt | ,            | ;                | Contiguous Fixed-Length | 1           |                   |
+| Car-Trajectory            | C:/mydata/trajectory2.txt | ,            | Space            | Contiguous Fixed-Length | 2            | 5                 |
 | Whale-Trajectory          | C:/mydata/trajectory3.txt | ,            | Newline          | Contiguous Fixed-Length | 6             |                   |
 
 The file would look like this:
 
 ```text
-Bird-Migration-Trajectory C:/mydata/trajectory1.txt , ; get_hotspot_fixed_length_contiguous 100
-Car-Trajectory C:/mydata/trajectory2.txt ,   get_hotspot_fixed_length_contiguous 10 5
+Bird-Migration-Trajectory C:/mydata/trajectory1.txt , ; get_hotspot_fixed_length_contiguous 1
+Car-Trajectory C:/mydata/trajectory2.txt ,   get_hotspot_fixed_length_contiguous 2 5
 Whale-Trajectory C:/mydata/trajectory3.txt , N get_hotspot_fixed_length_contiguous 6
 ```
 
 The trajectory files would look like this:
 
-#### C:/mydata/trajectory1.txt
+**C:/mydata/trajectory1.txt**
 ```text
 1,2;3,4;5,6;7,8;9,10
 ```
 
-#### C:/mydata/trajectory2.txt
+**C:/mydata/trajectory2.txt**
 
 ```text
 (1) this is a header with 
@@ -38,7 +38,7 @@ The trajectory files would look like this:
 1,2 3,4 5,6 7,8 9,10
 ```
 
-#### C:/mydata/trajectory3.txt
+**C:/mydata/trajectory3.txt**
 
 ```text
 1,2
