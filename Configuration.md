@@ -20,7 +20,7 @@ Car-Trajectory C:/mydata/trajectory2.txt ,   get_hotspot_fixed_length_contiguous
 Whale-Trajectory C:/mydata/trajectory3.txt , N get_hotspot_fixed_length_contiguous 6
 ```
 
-The trajectory files would look like this:
+The trajectory files look like this:
 
 **C:/mydata/trajectory1.txt**
 ```text
