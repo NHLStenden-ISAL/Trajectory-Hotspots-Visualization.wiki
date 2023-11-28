@@ -1,6 +1,6 @@
-* [Home](Home) - Home.
-* [Introduction](Introduction) - This explains what the tool is and what it can do.
-* [Installation](Installation) - This explains how to install the tool.
+* [Home](Home)
+* [Introduction](Introduction)
+* [Installation](Installation)
   * [Download](Installation#Download)
-  * [Build](Installation#Build)
-* [Configuration](Configuration) - This explains how to configure the tool.
+  * [Build](Installation#Build) (Optional)
+* [Configuration](Configuration)
