@@ -1,16 +1,10 @@
 # Configuration
 
----
-
 This page explains how to configure the tool.
 
 If you haven't installed the tool yet, check out the [Installation Guide](installation.md).
 
----
-
 ## Config.txt
-
----
 
 The configuration file is a simple text file with the following layout:
 
