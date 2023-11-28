@@ -1,7 +1,3 @@
-# Introduction
-
----
-
 This repository contains the visualization tool for
 the [Trajectory Hotspots](https://github.com/NHLStenden-ISAL/Trajectory_Hotspots) library.
 
