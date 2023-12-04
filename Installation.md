@@ -10,7 +10,7 @@
 
 ***
 
-## Build
+## Build (Optional for development)
 
 If you wish to clone the repository, follow the instructions below.
 
