@@ -5,3 +5,4 @@ Trajectory Hotspots Visualization is a tool to visualize trajectories and their 
   * [Download](Installation#Download)
   * [Build](Installation#Build) (Optional)
 * [Configuration](Configuration) - This explains how to configure the tool.
+* [Design](Design) - This explains how the different classes interact with each other.
