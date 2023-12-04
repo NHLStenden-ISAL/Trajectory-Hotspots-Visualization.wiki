@@ -4,3 +4,4 @@
   * [Download](Installation#Download)
   * [Build](Installation#Build) (Optional)
 * [Configuration](Configuration)
+* [Design](Design) (For developers)
