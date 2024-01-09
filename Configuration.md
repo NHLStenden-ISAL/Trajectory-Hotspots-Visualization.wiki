@@ -20,6 +20,8 @@ Car-Trajectory C:/mydata/trajectory2.txt ,   get_hotspot_fixed_length_contiguous
 Whale-Trajectory C:/mydata/trajectory3.txt , N get_hotspot_fixed_length_contiguous 6
 ```
 
+Note the spaces between the values, these are required.
+
 The trajectory files look like this:
 
 **C:/mydata/trajectory1.txt**
@@ -49,8 +51,6 @@ The trajectory files look like this:
 ```
 
 --- 
-
-Note the spaces between the values, these are required.
 
 When using a newline as delimiter use `N` as delimiter. like shown in the example above. Space is no different just use
 a space.
