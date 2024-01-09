@@ -26,7 +26,7 @@ These algorithms can be combined into four different algorithms:
 - Using real world data to find a hotspot of a trajectory and visualize it.
     - This could be anything from bird migration, car traffic, whale migration, to human movement.
 - Using the benchmarking tool to compare the algorithms against each other.
-    - This is useful to see which algorithm is the best for your use case.
+    - This is useful to see which algorithm is more performant and give insight into the complexity of the algorithms.
 - Visualize parts of the data structure used in the library.
     - This is useful to see how the data structure works and how it's built up.
 
@@ -38,8 +38,8 @@ The different algorithms could have different use cases, for example:
     - This algorithm could be used to indicate a stationary car, circling bird, or a whale that is staying in a certain
       area.
 - Contiguous Fixed-Length
-    - This algorithm could be used to figure out where 90% of a car's driving time is spent, or where a bird is flying
-      the most.
+    - This algorithm could be used to figure out where 90% of a car's driving time is spent contiguously, or where a bird is flying
+      the most contiguously. This rules out long stretches of flight and primarily puts the focus on individual cities, there it will be more dense than a straight line.
 - Non-Contiguous Fixed-Radius
     - This algorithm could be used to figure out a bird's nesting area or a feeding place.
 - Non-Contiguous Fixed-Length
