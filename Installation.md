@@ -30,6 +30,8 @@ vcpkg install opengl
 vcpkg integrate install
 ```
 
+vcpkg integrate install is for connecting vcpkg to visual studio.
+
 ### Optional
 
 Get the latest version of [Trajectory-Hotspots](https://github.com/NHLStenden-ISAL/Trajectory_Hotspots) library.
