@@ -1,6 +1,6 @@
 This page explains how to configure the tool.
 
-If you haven't installed the tool yet, check out the [Installation Guide](installation.md).
+If you haven't installed the tool yet, check out the [Installation Guide](installation).
 
 ## Config.txt
 
